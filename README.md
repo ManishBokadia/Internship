@@ -25,12 +25,13 @@ Scikit-learn
 
 
 Project Structure
-Fraud-Detection-Project/
-│
-├── Fraud_Analysis_Dataset.csv
-├── fraud_detection.py
-├── requirements.txt
-└── README.md
+
+Fraud-Detection-Project
+Fraud_Analysis_Dataset.csv
+fraud_detection.py
+requirements.txt
+README.md
+
 
 Workflow
 
@@ -53,5 +54,11 @@ Evaluation Metrics
 Accuracy
 Precision
 Recall
+F1 Score
+Confusion Matrix
+
+Author 
+Manish Bokadia 
+Machine Learning
 F1 Score
 Confusion Matrix
